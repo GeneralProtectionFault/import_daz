@@ -54,7 +54,7 @@ class DazSelectGroup(bpy.types.PropertyGroup):
 class Selector():
     selectedItems : CollectionProperty(type = DazSelectGroup)
 
-    selection : CollectionProperty(type = bpy.types.PropertyGroup)
+    selection : CollectionProperty(type = DazDummyGroup)
 
     filter : StringProperty(
         name = "Filter",
